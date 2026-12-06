@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "llamaCpp": {
+    "release": "b10456",
+    "commit": "f275595dd16f7ed3d644d4d8159b14b305960479",
+    "serverExecutableSHA256": "e7d9f892260d2e48b63bf7cbe9e263c8fc07fd5851fadd970aa741242efa7f29",
+    "version": "0.1.0-dev",
+    "versionBuild": 10456,
+    "versionCommit": "f275595dd",
+    "versionOutputSHA256": "44f2d25fddc8dfb7da8e2904521e55cdceba6f340b646fcf5a318e508d5b57d8",
+    "runtimeDylibSHA256": {
+      "libggml-base.0.dylib": "2b685f297a58ef269257fd0c6e8f5237338b3d03bc0135e436e83b8fa5e1df2f",
+      "libggml-blas.0.dylib": "16e8542c4df78d2d111eb5dcaff41cf1b27ba06980f4a658f0f18508d9824167",
+      "libggml-cpu.0.dylib": "b3694d111056ed6073a4d1f5f13e928f340e06906f713d0cc86c66a34d52a0f1",
+      "libggml-metal.0.dylib": "040648104a0308e878e513a3289f459b6c164ef5eef4954e71af4e09d6800813",
+      "libggml-rpc.0.dylib": "528a96c3a1fd5d890390b47622c2aa75a39575fb5bef1c673d442f48bc542658",
+      "libggml.0.dylib": "01e116f3f840b5e227fb9c7fd0e7a5cc282b5c73784940b7660627fed79478b8",
+      "libllama-common.0.dylib": "73fd04d5c496e62c9299f6d4ff3ba3df25d49c5b3fa27f8c03bda4d5f979e26d",
+      "libllama-server-impl.dylib": "10e6963a2bcf329021d88ff015244cb1e44869e128f614de187cc7fda340ff11",
+      "libllama.0.dylib": "a232596fa83cb04a006d805d25dbb5c5db7c706651b278b77a1a62e033acdb9a",
+      "libmtmd.0.dylib": "33f200489eb783e4532cd2c62eff0451f160f4bcfc98a1189e94112731455f14"
+    },
+    "archive": "llama-b10456-bin-macos-arm64.tar.gz",
+    "archiveSHA256": "5ab514e2b1c8b0276af2536ea2b58643952b6fe79c9bc83bb2e1a336b4ddeb6f",
+    "downloadURL": "https://github.com/ggml-org/llama.cpp/releases/download/b10456/llama-b10456-bin-macos-arm64.tar.gz"
+  },
+  "mlxSwiftLM": {
+    "release": "3.33.0+pr870",
+    "commit": "f1140f0f9df7bb854c018ae28c8daef93119ad3b",
+    "repository": "https://github.com/aleroot/mlx-swift-lm.git",
+    "localAgentPatchSHA256": "c66e969d501eebb489b1cc55224e53147acfe7bb32a1428009ee55d183a75e53",
+    "patchedFiles": [
+      {
+        "path": "Libraries/MLXLLM/Models/Qwen4Exp.swift",
+        "sha256": "e1db131a5f5a072221c1a945d3fce0bafa24f0e424c206eeb821c408918ad0d9"
+      },
+      {
+        "path": "Libraries/MLXLLM/Models/Qwen4ExpMTP.swift",
+        "sha256": "ed463b9359cd16e29c428fe255c7768437ef67e409a070d966da409da4176738"
+      },
+      {
+        "path": "Libraries/MLXLMCommon/Load.swift",
+        "sha256": "cdf92a114b0fcdb524901a80d8dd8456d5e40a75613cc7ee680721857a4468dc"
+      },
+      {
+        "path": "Libraries/MLXLMCommon/MTPDrafterModel.swift",
+        "sha256": "cd99a43e8cb3ff2cf7f228ac8037e52822aca8474b8528ce33e78cc5ff817f5b"
+      },
+      {
+        "path": "Libraries/MLXLMCommon/MTPSpeculativeTokenIterator.swift",
+        "sha256": "cff34598f0f6736364229956e36ca813cbe275dbda1e725775626921caa089ab"
+      },
+      {
+        "path": "Libraries/MLXLMCommon/Models/Qwen4Exp.swift",
+        "sha256": "4fd2f06b2edfa8e4650e287ff8a6cda88603edeb069439a2c04cae4201f3fe2d"
+      },
+      {
+        "path": "Libraries/MLXLMCommon/Models/Qwen4ExpFileBackedNGram.swift",
+        "sha256": "e56f6679e8dd79badb0e9000252d6ad6903722ffc101defaafca5556870063e3"
+      },
+      {
+        "path": "Libraries/MLXVLM/Models/Qwen4MoE.swift",
+        "sha256": "86a888a6ba22b29b529949009d8ca7eca9d671d16a0e8baf53389f3708f725c4"
+      },
+      {
+        "path": "Libraries/MLXVLM/Models/Qwen4MoEMTP.swift",
+        "sha256": "f32968ce72a0b6026d4da76ac32decbb58eb0e17b6487776b2d270e8c188a420"
+      }
+    ]
+  },
+  "mlxSwift": {
+    "release": "0.33.0",
+    "commit": "7ede4fd6d05f63305c1c0ebf4f8c1909a637c574",
+    "metalSourceTreeSHA256": "3c2e45e75c23d45a6bbfd41aac464969c4d3e85441ba23d567c859cdea77d18a",
+    "metalToolchainBuild": "27B47",
+    "metalCompilerVersion": "32023.922",
+    "macOSSDKVersion": "27.2",
+    "macOSSDKBuild": "26B118",
+    "deploymentTarget": "15.0",
+    "metallibSHA256": "cbfd8e0967b84fac4b98c3ade4b9bd37d1823ed80a1351a194b45036aa8ff683"
+  },
+  "mlxMTPHelper": {
+    "helperVersion": "0.4.0",
+    "protocolVersion": 3,
+    "mlxSwiftLMCommit": "f1140f0f9df7bb854c018ae28c8daef93119ad3b",
+    "mlxSwiftRelease": "0.33.0",
+    "mlxSwiftCommit": "7ede4fd6d05f63305c1c0ebf4f8c1909a637c574",
+    "qwenMTPPatchSHA256": "1dc905209b5a6ba2a11c4829abdb1522fe72b4e9f0bff6ad2ec62515d277e43b",
+    "patchedQwenMTPSourceSHA256": "dad49ba5a53bda4d999c3a531da1b947c7c7a379a9d4a0ed29359482c3ba500a",
+    "patchedEvaluateSourceSHA256": "405d9dae9f9a1ab60e68d877ea74f0af737ec8e0c1288a7652ae2e5f137b6483",
+    "mtpBlockSize": 2,
+    "networkDownloadsSupported": false
+  },
+  "mcpBroker": {
+    "serviceVersion": "0.2.0",
+    "protocolVersion": 1,
+    "bundleIdentifier": "com.finnmarx.localagent.mcp-broker",
+    "executableName": "LocalAgentMCPBrokerService",
+    "networkContract": "localOnlyNoNetwork",
+    "releaseEnabled": false,
+    "containmentEvidenceSHA256": null
+  },
+  "browser": {
+    "node": "24.18.0",
+    "nodeArchive": "node-v24.18.0-darwin-arm64.tar.gz",
+    "nodeArchiveSHA256": "e1a97e14c99c803e96c7339403282ea05a499c32f8d83defe9ef5ec66f979ed1",
+    "nodeExecutableSHA256": "ee6fb0e015284d83a91e8ec5213f43a157f8a392b58555301682892ba928c04a",
+    "nodeDownloadURL": "https://nodejs.org/dist/v24.18.0/node-v24.18.0-darwin-arm64.tar.gz",
+    "npm": "11.16.0",
+    "npmTreeSHA256": "311f488ef6cdde4f3b895ed520f3389298f55d73a7119c81702c49c6df94c455",
+    "packageLockSHA256": "155c4d2b0f6eaf6b975f744b6d2d52f689485b46a33ede9784d5ba1df5acbd8f",
+    "runtimeTreeSHA256": "40de76a7db2334c9dc4d014525f4e60ec2e68f10bfd7ed48ef8d123183c60f38",
+    "playwright": "1.62.1",
+    "chromiumRevision": "1234",
+    "chromiumVersion": "151.0.7922.34",
+    "ffmpegRevision": "1011"
+  },
+  "updater": {
+    "sparkle": "2.9.6",
+    "commit": "ac2def288cbff5cfc7df3ffef6abdf45b72bcb0a",
+    "signUpdateSHA256": "bfb52400c3da18bb4c251ac4818c2c2e1e31c2e649a45b31c11109b6e57b34ad"
+  }
+}

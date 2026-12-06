@@ -1,0 +1,11 @@
+tsudo PROPRIETARY BETA LICENSE
+
+Copyright (c) 2026 Finn Marx. All rights reserved.
+
+Permission is granted to install and use the accompanying tsudo beta binary, without charge, for personal evaluation and lawful work on Apple-silicon Macs. You may make reasonable backup copies of the unmodified installer.
+
+You may not redistribute, sublicense, sell, rent, host, reverse engineer, decompile, disassemble, or use the software to create a competing derivative, except to the limited extent such a restriction is prohibited by applicable law. Third-party components and user-supplied models remain governed by their own licenses and terms.
+
+THE BETA SOFTWARE IS PRE-RELEASE AND MAY CONTAIN ERRORS OR CAUSE LOSS OF DATA. IT IS PROVIDED "AS IS," WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE AUTHOR IS NOT LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR EXEMPLARY DAMAGES OR LOSS OF DATA, PROFITS, OR USE.
+
+You are responsible for reviewing agent actions, maintaining backups, complying with model and website terms, and using computer-control features only on systems and data you are authorized to operate. This license terminates automatically if you violate its terms, after which you must stop using and delete the beta.

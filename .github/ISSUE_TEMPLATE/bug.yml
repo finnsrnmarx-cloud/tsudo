@@ -1,0 +1,56 @@
+name: Bug report
+description: Report a reproducible tsudo binary issue without private data
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Do not attach prompts, credentials, model weights, private workspace files, or browser sessions.
+  - type: input
+    id: version
+    attributes:
+      label: tsudo version and build
+      placeholder: 0.5.0 (26), as shown in tsudo › About tsudo
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version and Mac model
+      placeholder: macOS 26.1, M3 Pro, 36 GB
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Feature area
+      options:
+        - Installation or update
+        - Model import or inference
+        - Agent or coding tools
+        - Browser tools
+        - Experimental Mac control
+        - Persistence or recovery
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      description: Use a disposable workspace and redact private values.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual result
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy confirmation
+      options:
+        - label: I inspected every attachment and removed private data and credentials.
+          required: true

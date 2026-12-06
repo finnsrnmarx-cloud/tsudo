@@ -1,0 +1,12 @@
+{
+  "client_id": "https://finnsrnmarx-cloud.github.io/tsudo/oauth/client-metadata.json",
+  "client_name": "tsudo",
+  "redirect_uris": [
+    "http://localhost:38917/callback",
+    "http://localhost/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "application_type": "native"
+}

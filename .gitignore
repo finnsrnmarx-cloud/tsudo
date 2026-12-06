@@ -1,0 +1,3 @@
+# Signed installers are uploaded as GitHub Release assets, not committed to Git.
+/release-assets/
+.DS_Store

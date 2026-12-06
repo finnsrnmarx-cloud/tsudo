@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security report
+    url: https://github.com/finnsrnmarx-cloud/tsudo/security/advisories/new
+    about: Report vulnerabilities privately. Do not open a public security issue.
+  - name: Question or suggestion
+    url: https://tsudo.dev/#faq
+    about: Read the FAQ, or email support@tsudo.dev. Do not include private prompts, credentials or files.
