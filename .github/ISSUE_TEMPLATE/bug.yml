@@ -10,7 +10,7 @@ body:
     id: version
     attributes:
       label: tsudo version and build
-      placeholder: 0.5.0 (26), as shown in tsudo › About tsudo
+      placeholder: 0.5.0 (27), as shown in tsudo › About tsudo
     validations:
       required: true
   - type: input

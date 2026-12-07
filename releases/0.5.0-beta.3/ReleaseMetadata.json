@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "productName": "tsudo",
+  "bundleIdentifier": "com.finnmarx.localagent",
+  "marketingVersion": "0.5.0",
+  "buildNumber": 27,
+  "releaseIdentifier": "0.5.0-beta.3",
+  "gitTag": "v0.5.0-beta.3",
+  "releaseChannel": "beta",
+  "updateDelivery": "manual",
+  "minimumMacOS": "26.0",
+  "architecture": "arm64"
+}

@@ -2,7 +2,7 @@
 
 ## Supported releases
 
-Only the newest public beta or stable release receives security fixes. This is the first public release; from the next one on, the previous two signed installers stay available, but older builds may contain known issues, and an older build cannot open data that a newer one has upgraded (see KNOWN_LIMITATIONS.md). Updating is manual in this version: tsudo does not check for updates, so install new versions from the Releases page yourself.
+Only the newest public beta or stable release receives security fixes. Earlier signed installers, up to the previous two, stay available on the Releases page, but older builds may contain known issues, and an older build cannot open data that a newer one has upgraded (see KNOWN_LIMITATIONS.md). Updating is manual in this version: tsudo does not check for updates, so install new versions from the Releases page yourself.
 
 ## Reporting a vulnerability
 

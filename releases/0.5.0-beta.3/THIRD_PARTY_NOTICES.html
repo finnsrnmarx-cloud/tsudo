@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>tsudo Third-Party Notices</title></head>
+<body>
+<h1>tsudo Third-Party Notices</h1>
+<p>tsudo is proprietary software that includes or links the following third-party components. Their licenses and terms remain in force, and their license texts are included in the app under <code>Contents/Resources/ThirdPartyLicenses</code>.</p>
+<table>
+<thead><tr><th>Component</th><th>Version</th><th>License</th></tr></thead>
+<tbody>
+<tr><td>llama.cpp</td><td>b13041 / 56354d96</td><td>MIT</td></tr>
+<tr><td>MLX Swift</td><td>0.33.0</td><td>MIT</td></tr>
+<tr><td>MLX Swift LM, modified by tsudo</td><td>3.33.0 + Qwen4 MoE pull request #870 (commit f1140f0f) + tsudo patch c66e969d</td><td>MIT</td></tr>
+<tr><td>XGrammar, inside MLX Swift LM</td><td>0.1.30</td><td>Apache-2.0</td></tr>
+<tr><td>picojson, inside XGrammar</td><td>as vendored in XGrammar 0.1.30</td><td>BSD-2-Clause</td></tr>
+<tr><td>PocketFFT, inside MLX Swift</td><td>as vendored in MLX Swift 0.33.0</td><td>BSD-3-Clause</td></tr>
+<tr><td>metal-cpp, inside MLX Swift</td><td>as vendored in MLX Swift 0.33.0</td><td>Apache-2.0</td></tr>
+<tr><td>nlohmann/json, inside MLX Swift and llama.cpp</td><td>as vendored in MLX Swift 0.33.0 and llama.cpp b13041</td><td>MIT</td></tr>
+<tr><td>cpp-httplib, inside llama.cpp</td><td>as vendored in llama.cpp b13041</td><td>MIT</td></tr>
+<tr><td>BoringSSL, inside llama.cpp</td><td>as built into llama.cpp b13041</td><td>Apache-2.0</td></tr>
+<tr><td>rotate-bits, inside llama.cpp (its SHA-1 and SHA-256 code is public domain)</td><td>as vendored in llama.cpp b13041</td><td>MIT</td></tr>
+<tr><td>MLX Swift LM MTP helper snapshot</td><td>f1140f0f + tsudo patch 1dc90520</td><td>MIT</td></tr>
+<tr><td>Swift Transformers</td><td>1.3.3</td><td>Apache-2.0</td></tr>
+<tr><td>Swift Hugging Face</td><td>0.9.0</td><td>Apache-2.0</td></tr>
+<tr><td>Swift Jinja</td><td>2.4.2</td><td>Apache-2.0</td></tr>
+<tr><td>EventSource</td><td>1.4.2</td><td>MIT</td></tr>
+<tr><td>Sparkle</td><td>2.9.6 / ac2def28</td><td>MIT and bundled third-party terms</td></tr>
+<tr><td>Swift ASN.1</td><td>1.7.1</td><td>Apache-2.0</td></tr>
+<tr><td>Swift Atomics</td><td>1.3.1</td><td>Apache-2.0</td></tr>
+<tr><td>Swift Collections</td><td>1.6.0</td><td>Apache-2.0</td></tr>
+<tr><td>Swift Crypto</td><td>4.5.1</td><td>Apache-2.0</td></tr>
+<tr><td>SwiftNIO</td><td>2.101.3</td><td>Apache-2.0</td></tr>
+<tr><td>Swift Numerics</td><td>1.1.1</td><td>Apache-2.0</td></tr>
+<tr><td>Swift Syntax</td><td>603.0.2</td><td>Apache-2.0</td></tr>
+<tr><td>Swift System</td><td>1.8.1</td><td>Apache-2.0</td></tr>
+<tr><td>yyjson</td><td>0.12.0</td><td>MIT</td></tr>
+<tr><td>Node.js</td><td>24.18.0</td><td>MIT and bundled third-party terms</td></tr>
+<tr><td>Playwright and Playwright Core</td><td>1.62.1</td><td>Apache-2.0</td></tr>
+<tr><td>fsevents</td><td>2.3.2</td><td>MIT</td></tr>
+<tr><td>Google Chrome for Testing, the visible browser, built by Google from Chromium</td><td>151.0.7922.34 / revision 1234</td><td>Google's terms for Chrome for Testing, Chromium's BSD-style license, and bundled third-party terms</td></tr>
+<tr><td>chrome-headless-shell, the background browser, built by Google from Chromium</td><td>151.0.7922.34 / revision 1234</td><td>Chromium's BSD-style license, bundled third-party terms, and Google's terms</td></tr>
+<tr><td>FFmpeg</td><td>n7.0.1, Playwright revision 1011</td><td>LGPL-2.1-or-later</td></tr>
+<tr><td>libvpx, inside the FFmpeg build</td><td>1.14.1</td><td>BSD-3-Clause</td></tr>
+<tr><td>zlib, inside the FFmpeg build</td><td>1.3.1</td><td>Zlib</td></tr>
+<tr><td>Qwen chat template, modified by tsudo</td><td>Qwen/Qwen3.8-27B revision 1d4bf0f2</td><td>Apache-2.0</td></tr>
+</tbody>
+</table>
+<p>The browsers are the Google Chrome for Testing and chrome-headless-shell builds that Playwright installs. Both are built by Google from Chromium, and Google's terms apply to them in addition to Chromium's open-source licenses. Chrome for Testing's Widevine content decryption module is removed before packaging, so the browser cannot play protected media.</p>
+<p>FFmpeg is licensed under the GNU Lesser General Public License, version 2.1 or later, whose text ships beside it as <code>COPYING.LGPLv2.1</code> and in the app as <code>FFmpeg-LGPL-2.1.txt</code>. tsudo includes the FFmpeg build that Playwright installs, version <code>n7.0.1-playwright-build-1011</code>, which Playwright runs as a separate program to record browser video. Its source code is FFmpeg's n7.0.1 release, <a href="https://ffmpeg.org/releases/ffmpeg-7.0.1.tar.xz">ffmpeg.org/releases/ffmpeg-7.0.1.tar.xz</a>, which is also attached, with its signature, to each tsudo release at <a href="https://github.com/finnsrnmarx-cloud/tsudo/releases">github.com/finnsrnmarx-cloud/tsudo/releases</a> that includes this build. It is configured with <code>--disable-debug --disable-autodetect --disable-everything --enable-ffmpeg --enable-protocol=pipe --enable-protocol=file --enable-parser=mjpeg --enable-decoder=mjpeg --enable-demuxer=image2pipe --enable-filter=pad --enable-filter=crop --enable-filter=scale --enable-muxer=webm --enable-libvpx --enable-static --enable-encoder=libvpx_vp8 --enable-decoder=libvpx_vp8 --enable-demuxer=matroska --enable-encoder=png --enable-zlib --enable-muxer=image2 --disable-iconv --disable-bzlib</code>. It statically includes libvpx 1.14.1 and zlib 1.3.1, whose license texts ship in the app inside <code>Chromium-Headless-LICENSE.txt</code>.</p>
+<p>XGrammar, picojson, PocketFFT, metal-cpp, nlohmann/json, cpp-httplib, rotate-bits and BoringSSL are compiled into the app from the engines that vendor them. Their license texts are in <code>ThirdPartyLicenses</code> as <code>XGrammar-Apache-2.0.txt</code> with <code>XGrammar-NOTICE.txt</code>, <code>picojson-BSD-2-Clause.txt</code>, <code>mlx-swift-ACKNOWLEDGMENTS.md</code> (PocketFFT, metal-cpp and nlohmann/json), <code>llama.cpp-cpp-httplib-MIT.txt</code>, <code>llama.cpp-nlohmann-json-MIT.txt</code> and <code>llama.cpp-rotate-bits-MIT.txt</code>. BoringSSL's license (Apache-2.0, with the licenses of its support code) is its section in <code>Chromium-Headless-LICENSE.txt</code>.</p>
+<p>The modified Qwen chat template is in the app under <code>Contents/Resources/ModelAdapters/qwen35</code>. The Apache License 2.0 text that covers it is in <code>Contents/Resources/ModelAdapters/qwen35-mlx-9b/LICENSE.txt</code>.</p>
+<p>Imported and downloaded model files are not part of tsudo. Each model remains subject to the license and acceptable-use terms displayed by its distributor.</p>
+</body>
+</html>
