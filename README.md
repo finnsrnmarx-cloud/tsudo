@@ -44,7 +44,7 @@ Settings › Model › Open Add Model Guide suggests a model size for your Mac's
 | 128 GB | 70–122B, 4- or 5-bit, or an efficient mixture-of-experts model | |
 | 256 GB | 120–200B, 4- or 5-bit, or 70B 8-bit | |
 
-To download a model, choose File › Download Model from Hugging Face… in tsudo, paste the model's link and click Find Download Options. For an MLX model click Select Complete MLX Model, or choose one GGUF version, then click the Download button, which shows the size. Nothing downloads until you click it. To use a model already on your Mac, choose File › Import Model… and pick a .gguf file or a complete MLX folder.
+To download a model, choose File › Download Model from Hugging Face… in tsudo, paste the model's link and click Find Download Options. For an MLX model click Select Complete MLX Model, or choose one GGUF version, then click the Download button, which shows the size. A GGUF version that comes in several files is one choice: the window lists every file and the total size. Nothing downloads until you click it. To use a model already on your Mac, choose File › Import Model… and pick a .gguf file (for a model that comes in several files, any one of them) or a complete MLX folder.
 
 ## Permissions
 
