@@ -8,13 +8,13 @@ tsudo runs language models and agent tasks on your Mac. It does not require an a
 
 tsudo keeps these in `~/Library/Application Support/com.finnmarx.localagent`: chats and tool results, up to three earlier copies of the chat database (made each time you quit tsudo and before an update changes the database), screenshots and files saved in a chat, copies of files from before the agent changed them (for Revert), files that chats without a workspace make (Local Chat's folder, which all of those chats share), projects you make with Create Project (File › Open Workspace…), agent worktrees, your skills, settings, downloaded models, and a separate browser profile that can hold cookies, history and site logins. Some settings are also kept in the app's macOS preferences.
 
-`~/Library/Caches/com.finnmarx.localagent` holds caches. macOS's web cache for tsudo there can keep copies of the requests and replies of chats with GGUF models, and of model lookups on Hugging Face. The visible browser keeps its page cache there too.
+`~/Library/Caches/com.finnmarx.localagent` holds caches. The visible browser keeps its page cache there. Chats with GGUF models and model lookups on Hugging Face no longer go through macOS's web cache; in tsudo 0.5.0 beta 5 and earlier they could leave copies there, which stay until you delete that folder.
 
 tsudo does not add its own encryption to these files. The browser profile's logins are not protected by the Keychain, so other programs running under your macOS account can read them. Settings › General › Clear Browser Data signs you out of every site in tsudo's browser and removes its cookies, history, downloads and the caches inside its profile. The visible browser's page cache, in `~/Library/Caches/com.finnmarx.localagent/Browser`, stays until you delete that folder.
 
 Time Machine skips saved chat files, Revert copies, tool outputs, the browser profile and downloaded models, though a model that is loaded while a backup runs can still be copied. It backs up the rest, including the chat database (with images attached to messages) and its earlier copies, Local Chat's folder, your projects, agent worktrees and skills. It does not back up `~/Library/Caches`.
 
-Hugging Face tokens stay in memory unless you turn on **Remember token in Mac Keychain**, though a lookup made with a token may leave a copy of it in macOS's web cache for tsudo until you delete `~/Library/Caches/com.finnmarx.localagent`. Connector sign-ins are kept in the macOS Keychain. Imported models and workspaces are saved as macOS security-scoped bookmarks.
+Hugging Face tokens stay in memory unless you turn on **Remember token in Mac Keychain**. In tsudo 0.5.0 beta 5 and earlier, a lookup made with a token could leave a copy of it in macOS's web cache for tsudo, which stays until you delete `~/Library/Caches/com.finnmarx.localagent`. Connector sign-ins are kept in the macOS Keychain. Imported models and workspaces are saved as macOS security-scoped bookmarks.
 
 ## Network activity
 
@@ -52,7 +52,7 @@ Deleting a chat removes its messages, tool history, saved files and screenshots,
 - Its messages, including images and Appshots attached to them, stay in the earlier copies of the chat database until tsudo has quit normally three more times.
 - Files it wrote into Local Chat's folder, or into its agent worktree, stay there.
 - Pages it opened and searches it made can stay in the history, cookies and cache of tsudo's browser, which all chats share, until you use Clear Browser Data; the visible browser's page cache stays until you delete `~/Library/Caches/com.finnmarx.localagent/Browser`.
-- For a chat with a GGUF model, macOS's web cache for tsudo keeps copies of that chat's requests and replies until you quit tsudo and delete `~/Library/Caches/com.finnmarx.localagent`.
+- For a chat with a GGUF model that ran in tsudo 0.5.0 beta 5 or earlier, macOS's web cache for tsudo can still hold copies of its requests and replies from then, until you quit tsudo and delete `~/Library/Caches/com.finnmarx.localagent`.
 - Copies may also remain in Time Machine backups.
 
 This version has no single delete-all button. To remove everything, follow the uninstall steps in the README. Models you imported and folders you connected with Choose Existing Folder stay where you put them. Projects you made with Create Project are inside tsudo's data folder.
