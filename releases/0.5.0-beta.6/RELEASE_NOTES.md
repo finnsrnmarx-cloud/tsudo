@@ -8,7 +8,7 @@ Faster replies
 - A loaded model now reads the open chat (its instructions, tools and earlier messages) while you write, so Send waits only for your new words. On an M5 Pro with 48 GB the first words came 0.07 to 0.38 seconds after Send instead of 1.7 to 8.8 seconds, across six models.
 - A second chat with the same model and setup uses the model already loaded instead of loading it again.
 - Picking a model or starting a new chat no longer stops the window for seconds: reading a model file's details is about 20 times faster.
-- Qwen4-35B-A3B on MLX now starts with N-gram + MTP, using the MTP layer that comes in its own folder (nothing extra to download), and it checks up to seven drafted words at a time. In runs of the engine on an M5 Pro, replies came at about 70 tokens per second for prose, 104 for code and 130 for rewrites, against 61 to 62 with it off. Every reply is still checked word by word by the model, so speed-ups never change what it writes.
+- Qwen4-35B-A3B on MLX now starts with N-gram + MTP, using the MTP layer that comes in its own folder (nothing extra to download), and it checks up to seven drafted words at a time. In runs of the engine on an M5 Pro, replies came at about 70 tokens per second for prose, 104 for code and 130 for rewrites, against 61 to 62 with it off. The model still checks every drafted word before it is kept; the wording can differ slightly from a reply with speed-ups off.
 - Drafts per step (model settings, Advanced) lets you fix how many words are drafted at once; Auto was the fastest overall.
 - Every profile (Fast, Balanced, Long, Max Speed) now keeps the model's fastest measured mode instead of turning speed-ups off.
 - llama.cpp is updated to b13171, its latest release.

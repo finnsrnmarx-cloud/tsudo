@@ -1,0 +1,28 @@
+name: Suggestion
+description: Suggest a change or a feature for tsudo
+title: "[Suggestion]: "
+labels: [suggestion]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for the idea. Do not include prompts, credentials, private files or anything else you would not post publicly.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like tsudo to do?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help you?
+      description: What you were trying to do, and what got in the way.
+    validations:
+      required: false
+  - type: input
+    id: mac
+    attributes:
+      label: Your Mac (optional)
+      placeholder: M3 Pro, 36 GB, macOS 26.1
+    validations:
+      required: false
