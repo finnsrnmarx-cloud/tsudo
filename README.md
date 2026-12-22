@@ -31,20 +31,19 @@ This must print `TeamIdentifier=WD6W6K6MR3`.
 
 ## Pick a model
 
-Settings › Model › Open Add Model Guide suggests a model size for your Mac's memory, from this table. Qwen models are the ones tested with tools. Other models can chat and can try tools, with results that depend on the model. Each model has its own license; read it on the model's page.
+tsudo suggests a model for your Mac's memory, from its own benchmark of nine models on one Mac (M5 Pro, 48 GB). The table is in Settings › Model › Open Add Model Guide. Figures for other Macs are estimates. Each model has its own license; read it on the model's page.
 
-| Mac memory | Model size | For example |
+| Mac memory | A good first model | Notes |
 |---|---|---|
-| 8 GB | 3–4B, 4-bit | Qwen 4B, or a small Gemma vision model |
-| 16 GB | 7–9B, 4-bit | Qwen3.5 9B 4-bit: https://huggingface.co/mlx-community/Qwen3.5-9B-4bit |
-| 24 GB | 12–14B, 4- or 5-bit | Gemma 12B or DeepSeek 14B distill, not tested with tools. For tools, use Qwen3.5 9B. |
-| 32 GB | 27–32B, 4-bit | Qwen3.8 27B 4-bit |
-| 48 GB | 27B, 5-bit | Qwen3.8 27B 5-bit: https://huggingface.co/lmstudio-community/Qwen3.8-27B-MLX-5bit, or 4-bit for more speed |
-| 64 GB | 27–35B, 5- or 6-bit | Qwen 27B 5- or 6-bit, or Gemma 31B 4-bit |
-| 128 GB | 70–122B, 4- or 5-bit, or an efficient mixture-of-experts model | |
-| 256 GB | 120–200B, 4- or 5-bit, or 70B 8-bit | |
+| 8 GB | MiniCPM5 2B, Q8_0 GGUF | About 3.6 GB in use. Qwen3.5 4B also reads pictures. |
+| 16 GB | MiniCPM5 15B-A2.5B, Q4_K_M GGUF | About 10 GB in use. |
+| 24 GB | MiniCPM5 15B-A2.5B, Q4_K_M GGUF | Or Ternary Bonsai 27B PQ2_0 (needs an M3 or later), or Qwen4 35B-A3B at about 1.5 bits, which reads pictures. |
+| 32 GB | Qwen4 35B-A3B, 4-bit GGUF | Part of it is read from the SSD, so it is slower than on 48 GB. |
+| 48 GB | Qwen4 35B-A3B, 4-bit GGUF or MLX | Reads pictures. Flint v1.1 is the choice for code. |
+| 64 GB | Qwen4 35B-A3B, 4-bit | With room for a helper model, or Qwen3.8 Flash-Next Q2_0. |
+| 128 GB and more | Qwen3.8 Flash-Next, Q2_0 GGUF or larger | |
 
-To download a model, choose File › Download Model from Hugging Face… in tsudo, paste the model's link and click Find Download Options. For an MLX model click Select Complete MLX Model, or choose one GGUF version, then click the Download button, which shows the size. A GGUF version that comes in several files is one choice: the window lists every file and the total size. Nothing downloads until you click it. To use a model already on your Mac, choose File › Import Model… and pick a .gguf file (for a model that comes in several files, any one of them) or a complete MLX folder.
+To download a model, choose File › Download Model from Hugging Face…. The window shows tsudo's picks, searches Hugging Face, and lists every version of a model with its size and whether it fits your Mac. Nothing downloads until you click the Download button, which shows the size. The tab On this Mac lists models you already have, also from LM Studio and Hugging Face. To add one from another place, choose File › Import Model… and pick a .gguf file (for a model that comes in several files, any one of them) or a complete MLX folder.
 
 ## Permissions
 
